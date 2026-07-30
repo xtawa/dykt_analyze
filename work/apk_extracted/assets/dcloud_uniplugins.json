@@ -1,0 +1,1 @@
+{"nativePlugins":[{"plugins":[{"type":"module","name":"dykt-MpaasScan","class":"com.dykt.uniplugins.mpaas_scan.Main"}],"version":"1.0.0"},{"plugins":[{"type":"module","name":"dykt-pdfrendererview","class":"com.dykt.uniplugins.pdfrendererview.Main"}],"version":"1.0.0"}]}

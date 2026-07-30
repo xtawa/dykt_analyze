@@ -1,0 +1,2733 @@
+{
+  "purpose": "Static-analysis-only reduced copy; not intended for installation.",
+  "source_filename": "com.dykt.dyxxj.penc",
+  "source_sha256": "ce4ce232c98c8933acef1c530260be425dddb9d655aed4ae8946f05d1125c8cd",
+  "kept_entries": 464,
+  "omitted_media_entries": 535,
+  "omitted_media_uncompressed_bytes": 9412631,
+  "omitted_media_compressed_bytes": 9380124,
+  "unreadable_source_entries": [
+    {
+      "name": "META-INF/MANIFEST.MF",
+      "error": "BadZipFile"
+    },
+    {
+      "name": "META-INF/CERT.SF",
+      "error": "BadZipFile"
+    },
+    {
+      "name": "META-INF/CERT.RSA",
+      "error": "BadZipFile"
+    },
+    {
+      "name": "res/interpolator/btn_checkbox_checked_mtrl_animation_interpolator_0.xml",
+      "error": "BadZipFile"
+    },
+    {
+      "name": "res/anim/image_fade_in.xml",
+      "error": "BadZipFile"
+    },
+    {
+      "name": "res/drawable/uni_prompt_shape_btn_bg_normal_right.xml",
+      "error": "BadZipFile"
+    },
+    {
+      "name": "res/drawable/dcloud_slt_as_ios7_other_bt_middle.xml",
+      "error": "BadZipFile"
+    },
+    {
+      "name": "res/layout/scan_title_bar.xml",
+      "error": "BadZipFile"
+    },
+    {
+      "name": "res/drawable/notification_bg_low.xml",
+      "error": "BadZipFile"
+    },
+    {
+      "name": "assets/libjiagu_x64.so",
+      "error": "BadZipFile"
+    },
+    {
+      "name": "res/drawable/abc_list_selector_background_transition_holo_light.xml",
+      "error": "BadZipFile"
+    }
+  ],
+  "omitted_media": [
+    {
+      "name": "res/drawable/download_icon.png",
+      "size": 200,
+      "compressed_size": 200
+    },
+    {
+      "name": "res/drawable-xxxhdpi/abc_ic_star_black_36dp.png",
+      "size": 2088,
+      "compressed_size": 2088
+    },
+    {
+      "name": "res/drawable/dcloud_ad_actionsheet_top_normal.9.png",
+      "size": 351,
+      "compressed_size": 351
+    },
+    {
+      "name": "res/drawable-hdpi/abc_list_divider_mtrl_alpha.9.png",
+      "size": 167,
+      "compressed_size": 167
+    },
+    {
+      "name": "res/drawable-xhdpi/abc_text_select_handle_middle_mtrl_dark.png",
+      "size": 921,
+      "compressed_size": 921
+    },
+    {
+      "name": "res/drawable-xxhdpi/abc_ic_menu_copy_mtrl_am_alpha.png",
+      "size": 347,
+      "compressed_size": 347
+    },
+    {
+      "name": "res/drawable-xhdpi/abc_ic_star_black_16dp.png",
+      "size": 655,
+      "compressed_size": 655
+    },
+    {
+      "name": "res/drawable-xxhdpi/abc_btn_switch_to_on_mtrl_00001.9.png",
+      "size": 2734,
+      "compressed_size": 2734
+    },
+    {
+      "name": "res/drawable-hdpi/dcloud_shadow_left.png",
+      "size": 275,
+      "compressed_size": 275
+    },
+    {
+      "name": "res/drawable-hdpi/weex_video_ic_muteoff.png",
+      "size": 818,
+      "compressed_size": 818
+    },
+    {
+      "name": "res/drawable-xxhdpi/img_empty.png",
+      "size": 65984,
+      "compressed_size": 65984
+    },
+    {
+      "name": "res/drawable-mdpi/abc_ic_menu_paste_mtrl_am_alpha.png",
+      "size": 233,
+      "compressed_size": 233
+    },
+    {
+      "name": "assets/apps/__UNI__8F6C3B7/www/assets/login-cover.872652b5.png",
+      "size": 146529,
+      "compressed_size": 146529
+    },
+    {
+      "name": "assets/apps/__UNI__8F6C3B7/www/assets/watch-course-time-icon.f6128636.png",
+      "size": 7613,
+      "compressed_size": 7613
+    },
+    {
+      "name": "res/drawable-xhdpi/dcloud_streamapp_about_first_start_short_cut_normal.png",
+      "size": 1198,
+      "compressed_size": 1198
+    },
+    {
+      "name": "assets/apps/__UNI__8F6C3B7/www/assets/holiday-sprint-bg.7b6a4927.png",
+      "size": 87898,
+      "compressed_size": 87898
+    },
+    {
+      "name": "res/drawable-xhdpi/dcloud_as_cancel_bt_bg.9.png",
+      "size": 3775,
+      "compressed_size": 3775
+    },
+    {
+      "name": "res/drawable-hdpi/video_ic_brightness.png",
+      "size": 493,
+      "compressed_size": 493
+    },
+    {
+      "name": "assets/res/point.png",
+      "size": 1783,
+      "compressed_size": 1783
+    },
+    {
+      "name": "res/drawable-mdpi/dcloud_gallery_permission_add.png",
+      "size": 461,
+      "compressed_size": 461
+    },
+    {
+      "name": "res/drawable-hdpi/abc_btn_switch_to_on_mtrl_00012.9.png",
+      "size": 1431,
+      "compressed_size": 1431
+    },
+    {
+      "name": "assets/apps/__UNI__8F6C3B7/www/assets/bg.5ad05d1e.png",
+      "size": 812749,
+      "compressed_size": 812749
+    },
+    {
+      "name": "assets/apps/__UNI__8F6C3B7/www/assets/total-data-bg.97079a4a.png",
+      "size": 203686,
+      "compressed_size": 203686
+    },
+    {
+      "name": "res/drawable-mdpi/abc_btn_check_to_on_mtrl_015.png",
+      "size": 428,
+      "compressed_size": 428
+    },
+    {
+      "name": "res/drawable-xxxhdpi/abc_scrubber_control_to_pressed_mtrl_000.png",
+      "size": 665,
+      "compressed_size": 665
+    },
+    {
+      "name": "res/drawable-xhdpi/notification_bg_normal.9.png",
+      "size": 221,
+      "compressed_size": 221
+    },
+    {
+      "name": "res/drawable-hdpi/abc_list_longpressed_holo.9.png",
+      "size": 229,
+      "compressed_size": 229
+    },
+    {
+      "name": "res/drawable-ldrtl-xxxhdpi/abc_ic_menu_copy_mtrl_am_alpha.png",
+      "size": 398,
+      "compressed_size": 398
+    },
+    {
+      "name": "assets/apps/__UNI__8F6C3B7/www/assets/ai-testing-bg.c58b8606.png",
+      "size": 700917,
+      "compressed_size": 700917
+    },
+    {
+      "name": "assets/apps/__UNI__8F6C3B7/www/assets/p5.4978caf8.png",
+      "size": 61042,
+      "compressed_size": 61042
+    },
+    {
+      "name": "res/drawable-hdpi/video_ic_center_pause.png",
+      "size": 373,
+      "compressed_size": 373
+    },
+    {
+      "name": "res/drawable-xxhdpi/abc_switch_track_mtrl_alpha.9.png",
+      "size": 922,
+      "compressed_size": 922
+    },
+    {
+      "name": "assets/apps/__UNI__8F6C3B7/www/assets/ai-practice-bg.b97aec4e.png",
+      "size": 238713,
+      "compressed_size": 238713
+    },
+    {
+      "name": "res/mipmap-xxhdpi/dcloud_gallery_edit_ok.png",
+      "size": 1128,
+      "compressed_size": 1128
+    },
+    {
+      "name": "assets/res/dcloud_prograss_snow1.png",
+      "size": 6924,
+      "compressed_size": 6924
+    },
+    {
+      "name": "assets/apps/__UNI__8F6C3B7/www/assets/empty-good.094c2216.png",
+      "size": 14057,
+      "compressed_size": 14057
+    },
+    {
+      "name": "res/drawable/dcloud_shortcut_guide_huawei.gif",
+      "size": 70921,
+      "compressed_size": 70921
+    },
+    {
+      "name": "res/drawable-mdpi/abc_ic_menu_copy_mtrl_am_alpha.png",
+      "size": 176,
+      "compressed_size": 176
+    },
+    {
+      "name": "res/drawable-hdpi/abc_spinner_mtrl_am_alpha.9.png",
+      "size": 416,
+      "compressed_size": 416
+    },
+    {
+      "name": "res/drawable-xxhdpi/icon_torch_on.png",
+      "size": 2356,
+      "compressed_size": 2356
+    },
+    {
+      "name": "res/drawable-xxhdpi/icon.png",
+      "size": 887,
+      "compressed_size": 887
+    },
+    {
+      "name": "assets/apps/__UNI__8F6C3B7/www/assets/watch-video-time.64cf7838.png",
+      "size": 7740,
+      "compressed_size": 7740
+    },
+    {
+      "name": "assets/apps/__UNI__8F6C3B7/www/assets/data-detail-triangle-icon.1edec881.png",
+      "size": 258,
+      "compressed_size": 258
+    },
+    {
+      "name": "res/drawable-xxxhdpi/abc_ic_star_half_black_16dp.png",
+      "size": 731,
+      "compressed_size": 731
+    },
+    {
+      "name": "res/mipmap-xxxhdpi/dcloud_gallery_edit_revert.png",
+      "size": 1237,
+      "compressed_size": 1237
+    },
+    {
+      "name": "res/drawable-ldrtl-xxxhdpi/abc_spinner_mtrl_am_alpha.9.png",
+      "size": 535,
+      "compressed_size": 535
+    },
+    {
+      "name": "res/drawable-xhdpi/abc_btn_check_to_on_mtrl_000.png",
+      "size": 353,
+      "compressed_size": 353
+    },
+    {
+      "name": "res/drawable-xhdpi/abc_text_select_handle_right_mtrl_light.png",
+      "size": 344,
+      "compressed_size": 344
+    },
+    {
+      "name": "res/drawable-hdpi/abc_ab_share_pack_mtrl_alpha.9.png",
+      "size": 292,
+      "compressed_size": 292
+    },
+    {
+      "name": "assets/fonts/unincomponents.ttf",
+      "size": 4360,
+      "compressed_size": 2302
+    },
+    {
+      "name": "res/drawable-hdpi/abc_ic_menu_copy_mtrl_am_alpha.png",
+      "size": 280,
+      "compressed_size": 280
+    },
+    {
+      "name": "res/drawable-xxhdpi/abc_textfield_default_mtrl_alpha.9.png",
+      "size": 217,
+      "compressed_size": 217
+    },
+    {
+      "name": "res/drawable-xxhdpi/h5_title_bar_progress_bg.webp",
+      "size": 1282,
+      "compressed_size": 1282
+    },
+    {
+      "name": "assets/apps/__UNI__8F6C3B7/www/assets/junior-async-and-test-banner.841b5744.png",
+      "size": 825418,
+      "compressed_size": 825418
+    },
+    {
+      "name": "assets/apps/__UNI__8F6C3B7/www/__uniapperror.png",
+      "size": 5842,
+      "compressed_size": 5842
+    },
+    {
+      "name": "res/drawable-xxhdpi/abc_list_selector_disabled_holo_dark.9.png",
+      "size": 273,
+      "compressed_size": 273
+    },
+    {
+      "name": "assets/apps/__UNI__8F6C3B7/www/assets/new-online-icon.a4fc50b8.png",
+      "size": 3772,
+      "compressed_size": 3772
+    },
+    {
+      "name": "res/drawable-hdpi/video_ic_return_back.png",
+      "size": 306,
+      "compressed_size": 306
+    },
+    {
+      "name": "res/drawable-xxhdpi/abc_ic_star_black_48dp.png",
+      "size": 2088,
+      "compressed_size": 2088
+    },
+    {
+      "name": "res/drawable-xhdpi/abc_btn_switch_to_on_mtrl_00012.9.png",
+      "size": 2029,
+      "compressed_size": 2029
+    },
+    {
+      "name": "assets/apps/__UNI__8F6C3B7/www/assets/async-course-banner.e9af1af6.png",
+      "size": 508196,
+      "compressed_size": 508196
+    },
+    {
+      "name": "assets/res/dcloud_beep.ogg",
+      "size": 5176,
+      "compressed_size": 5176
+    },
+    {
+      "name": "res/drawable-xhdpi/dcloud_as_bg_ios6.9.png",
+      "size": 487,
+      "compressed_size": 487
+    },
+    {
+      "name": "res/mipmap-xxxhdpi/dcloud_gallery_edit_text.png",
+      "size": 1123,
+      "compressed_size": 1123
+    },
+    {
+      "name": "assets/apps/__UNI__8F6C3B7/www/assets/ai-testing-complex.fbaa07b6.png",
+      "size": 185397,
+      "compressed_size": 185397
+    },
+    {
+      "name": "res/drawable/dcloud_ad_actionsheet_bottom_normal.9.png",
+      "size": 356,
+      "compressed_size": 356
+    },
+    {
+      "name": "res/drawable-hdpi/abc_list_pressed_holo_dark.9.png",
+      "size": 229,
+      "compressed_size": 229
+    },
+    {
+      "name": "res/drawable-xxhdpi/home_img_online.png",
+      "size": 132835,
+      "compressed_size": 132835
+    },
+    {
+      "name": "res/drawable-xhdpi/abc_spinner_mtrl_am_alpha.9.png",
+      "size": 504,
+      "compressed_size": 504
+    },
+    {
+      "name": "res/drawable-xxhdpi/abc_ic_menu_paste_mtrl_am_alpha.png",
+      "size": 510,
+      "compressed_size": 510
+    },
+    {
+      "name": "res/drawable-xhdpi/abc_scrubber_control_to_pressed_mtrl_005.png",
+      "size": 556,
+      "compressed_size": 556
+    },
+    {
+      "name": "res/mipmap-xxhdpi/dcloud_gallery_edit_cancel.png",
+      "size": 1108,
+      "compressed_size": 1108
+    },
+    {
+      "name": "assets/apps/__UNI__8F6C3B7/www/assets/wrong-practice-bg.769223e3.png",
+      "size": 48615,
+      "compressed_size": 48615
+    },
+    {
+      "name": "res/drawable-xxhdpi/torch_on.webp",
+      "size": 558,
+      "compressed_size": 558
+    },
+    {
+      "name": "res/drawable-xxhdpi/abc_text_select_handle_left_mtrl_light.png",
+      "size": 444,
+      "compressed_size": 444
+    },
+    {
+      "name": "res/drawable-xhdpi/shortcut_permission_guide_play.png",
+      "size": 1692,
+      "compressed_size": 1692
+    },
+    {
+      "name": "assets/apps/__UNI__8F6C3B7/www/assets/ota.3071a4ab.png",
+      "size": 12052,
+      "compressed_size": 12052
+    },
+    {
+      "name": "res/drawable-xxhdpi/scan_from_gallery_normal.png",
+      "size": 615,
+      "compressed_size": 615
+    },
+    {
+      "name": "res/drawable-xxhdpi/abc_scrubber_control_to_pressed_mtrl_000.png",
+      "size": 588,
+      "compressed_size": 588
+    },
+    {
+      "name": "res/drawable-mdpi/abc_list_pressed_holo_dark.9.png",
+      "size": 229,
+      "compressed_size": 229
+    },
+    {
+      "name": "res/drawable-xhdpi/abc_scrubber_control_off_mtrl_alpha.png",
+      "size": 344,
+      "compressed_size": 344
+    },
+    {
+      "name": "res/drawable-hdpi/splash.png",
+      "size": 6835,
+      "compressed_size": 6835
+    },
+    {
+      "name": "res/drawable-xhdpi/abc_menu_hardkey_panel_mtrl_mult.9.png",
+      "size": 1545,
+      "compressed_size": 1545
+    },
+    {
+      "name": "assets/apps/__UNI__8F6C3B7/www/assets/junior-async-and-test-record.b87f280d.png",
+      "size": 186935,
+      "compressed_size": 186935
+    },
+    {
+      "name": "res/drawable-xxxhdpi/abc_ic_menu_paste_mtrl_am_alpha.png",
+      "size": 664,
+      "compressed_size": 664
+    },
+    {
+      "name": "res/drawable-xxhdpi/abc_ic_star_half_black_16dp.png",
+      "size": 584,
+      "compressed_size": 584
+    },
+    {
+      "name": "assets/apps/__UNI__8F6C3B7/www/assets/notice-popup-top-img.1edfc382.png",
+      "size": 11755,
+      "compressed_size": 11755
+    },
+    {
+      "name": "res/drawable-xxhdpi/img_pdf.png",
+      "size": 13197,
+      "compressed_size": 13197
+    },
+    {
+      "name": "assets/apps/__UNI__8F6C3B7/www/assets/p4.86ef1957.png",
+      "size": 19238,
+      "compressed_size": 19238
+    },
+    {
+      "name": "assets/apps/__UNI__8F6C3B7/www/assets/holiday-sprint-new.1017f795.png",
+      "size": 6126,
+      "compressed_size": 6126
+    },
+    {
+      "name": "res/drawable-xxhdpi/abc_list_focused_holo.9.png",
+      "size": 250,
+      "compressed_size": 250
+    },
+    {
+      "name": "res/drawable-hdpi/abc_list_pressed_holo_light.9.png",
+      "size": 229,
+      "compressed_size": 229
+    },
+    {
+      "name": "assets/apps/__UNI__8F6C3B7/www/assets/calendar-show-data-bg.adce8a55.png",
+      "size": 183894,
+      "compressed_size": 183894
+    },
+    {
+      "name": "res/drawable-xxhdpi/big_progress_bar.png",
+      "size": 622,
+      "compressed_size": 622
+    },
+    {
+      "name": "res/drawable-xxhdpi/titlebar_back.png",
+      "size": 1503,
+      "compressed_size": 1503
+    },
+    {
+      "name": "res/drawable-mdpi/abc_ab_share_pack_mtrl_alpha.9.png",
+      "size": 291,
+      "compressed_size": 291
+    },
+    {
+      "name": "res/drawable-ldrtl-mdpi/abc_ic_menu_cut_mtrl_alpha.png",
+      "size": 380,
+      "compressed_size": 380
+    },
+    {
+      "name": "res/drawable-xhdpi/dcloud_actionsheet_bottom_normal.9.png",
+      "size": 356,
+      "compressed_size": 356
+    },
+    {
+      "name": "res/drawable-xxhdpi/scan_aimingbox_lu.png",
+      "size": 125,
+      "compressed_size": 125
+    },
+    {
+      "name": "res/mipmap-xhdpi/dcloud_gallery_edit_doodle.png",
+      "size": 626,
+      "compressed_size": 626
+    },
+    {
+      "name": "res/drawable-mdpi/abc_list_focused_holo.9.png",
+      "size": 238,
+      "compressed_size": 238
+    },
+    {
+      "name": "res/drawable-ldrtl-xhdpi/abc_ic_menu_copy_mtrl_am_alpha.png",
+      "size": 236,
+      "compressed_size": 236
+    },
+    {
+      "name": "res/drawable-xhdpi/abc_list_pressed_holo_light.9.png",
+      "size": 229,
+      "compressed_size": 229
+    },
+    {
+      "name": "assets/apps/__UNI__8F6C3B7/www/assets/holiday-sprint-yuke.61f7cd22.png",
+      "size": 56265,
+      "compressed_size": 56265
+    },
+    {
+      "name": "res/drawable-xxhdpi/abc_ic_star_black_36dp.png",
+      "size": 1704,
+      "compressed_size": 1704
+    },
+    {
+      "name": "res/drawable-mdpi/abc_list_divider_mtrl_alpha.9.png",
+      "size": 167,
+      "compressed_size": 167
+    },
+    {
+      "name": "res/drawable-hdpi/abc_text_select_handle_right_mtrl_light.png",
+      "size": 277,
+      "compressed_size": 277
+    },
+    {
+      "name": "res/drawable-xhdpi/dcloud_actionsheet_middle_normal.9.png",
+      "size": 237,
+      "compressed_size": 237
+    },
+    {
+      "name": "res/drawable-hdpi/scan_from_album_normal.webp",
+      "size": 506,
+      "compressed_size": 506
+    },
+    {
+      "name": "res/drawable-mdpi/abc_ic_menu_share_mtrl_alpha.png",
+      "size": 544,
+      "compressed_size": 544
+    },
+    {
+      "name": "res/drawable-mdpi/abc_ic_menu_cut_mtrl_alpha.png",
+      "size": 376,
+      "compressed_size": 376
+    },
+    {
+      "name": "res/drawable/back.png",
+      "size": 462,
+      "compressed_size": 462
+    },
+    {
+      "name": "res/drawable-hdpi/video_ic_play_circle.png",
+      "size": 1148,
+      "compressed_size": 1148
+    },
+    {
+      "name": "res/drawable-xxxhdpi/abc_btn_check_to_on_mtrl_015.png",
+      "size": 550,
+      "compressed_size": 550
+    },
+    {
+      "name": "res/drawable-hdpi/dcloud_assistan_loc.png",
+      "size": 474,
+      "compressed_size": 474
+    },
+    {
+      "name": "res/drawable-xhdpi/abc_ic_menu_share_mtrl_alpha.png",
+      "size": 918,
+      "compressed_size": 918
+    },
+    {
+      "name": "res/drawable-mdpi/abc_text_select_handle_left_mtrl_light.png",
+      "size": 237,
+      "compressed_size": 237
+    },
+    {
+      "name": "res/drawable-hdpi/abc_btn_radio_to_on_mtrl_015.png",
+      "size": 752,
+      "compressed_size": 752
+    },
+    {
+      "name": "res/drawable-hdpi/abc_ic_star_half_black_48dp.png",
+      "size": 783,
+      "compressed_size": 783
+    },
+    {
+      "name": "res/mipmap-xhdpi/dcloud_gallery_edit_text.png",
+      "size": 758,
+      "compressed_size": 758
+    },
+    {
+      "name": "assets/fonts/dcloud_iconfont.ttf",
+      "size": 2372,
+      "compressed_size": 1514
+    },
+    {
+      "name": "res/drawable-xxhdpi/ic_refresh.webp",
+      "size": 490,
+      "compressed_size": 490
+    },
+    {
+      "name": "res/drawable-xxhdpi/abc_btn_radio_to_on_mtrl_015.png",
+      "size": 1466,
+      "compressed_size": 1466
+    },
+    {
+      "name": "res/drawable-xxhdpi/ic_play.png",
+      "size": 1956,
+      "compressed_size": 1956
+    },
+    {
+      "name": "res/drawable-xxxhdpi/abc_text_select_handle_left_mtrl_light.png",
+      "size": 550,
+      "compressed_size": 550
+    },
+    {
+      "name": "res/drawable-xxhdpi/logo_qbdykt.png",
+      "size": 4034,
+      "compressed_size": 4034
+    },
+    {
+      "name": "res/drawable-hdpi/notify_panel_notification_icon_bg.png",
+      "size": 93,
+      "compressed_size": 93
+    },
+    {
+      "name": "res/drawable-mdpi/abc_scrubber_control_to_pressed_mtrl_000.png",
+      "size": 202,
+      "compressed_size": 202
+    },
+    {
+      "name": "res/mipmap-xhdpi/dcloud_gallery_edit_cancel.png",
+      "size": 823,
+      "compressed_size": 823
+    },
+    {
+      "name": "res/drawable-mdpi/abc_btn_radio_to_on_mtrl_000.png",
+      "size": 428,
+      "compressed_size": 428
+    },
+    {
+      "name": "res/drawable-hdpi/dcloud_gallery_permission_add.png",
+      "size": 643,
+      "compressed_size": 643
+    },
+    {
+      "name": "res/drawable-xhdpi/dcloud_gallery_video.png",
+      "size": 14900,
+      "compressed_size": 14900
+    },
+    {
+      "name": "res/drawable-hdpi/video_ic_volume_off.png",
+      "size": 950,
+      "compressed_size": 950
+    },
+    {
+      "name": "res/drawable-xxhdpi/ic_back_normal.png",
+      "size": 2204,
+      "compressed_size": 2204
+    },
+    {
+      "name": "res/drawable-xhdpi/shortcut_permission_guide_bg.9.png",
+      "size": 540,
+      "compressed_size": 540
+    },
+    {
+      "name": "res/drawable-xxhdpi/abc_ic_commit_search_api_mtrl_alpha.png",
+      "size": 305,
+      "compressed_size": 305
+    },
+    {
+      "name": "res/drawable-xhdpi/dcloud_streamapp_about_first_start_short_cut_cheked.png",
+      "size": 1274,
+      "compressed_size": 1274
+    },
+    {
+      "name": "res/drawable-ldrtl-mdpi/abc_spinner_mtrl_am_alpha.9.png",
+      "size": 385,
+      "compressed_size": 385
+    },
+    {
+      "name": "res/drawable-hdpi/download_cancel_press.png",
+      "size": 1155,
+      "compressed_size": 1155
+    },
+    {
+      "name": "res/drawable-xhdpi/dcloud_streamapp_about_feedback.png",
+      "size": 806,
+      "compressed_size": 806
+    },
+    {
+      "name": "res/drawable-xhdpi/dcloud_actionsheet_top_pressed.9.png",
+      "size": 340,
+      "compressed_size": 340
+    },
+    {
+      "name": "res/drawable-xxhdpi/abc_text_select_handle_right_mtrl_dark.png",
+      "size": 448,
+      "compressed_size": 448
+    },
+    {
+      "name": "res/drawable-xhdpi/dcloud_actionsheet_middle_pressed.9.png",
+      "size": 237,
+      "compressed_size": 237
+    },
+    {
+      "name": "res/drawable-xxhdpi/h5_title_bar_progress_bg_gold.webp",
+      "size": 1144,
+      "compressed_size": 1144
+    },
+    {
+      "name": "assets/apps/__UNI__8F6C3B7/www/assets/select-check-mark.d19e4e09.png",
+      "size": 577,
+      "compressed_size": 577
+    },
+    {
+      "name": "res/drawable-xxhdpi/home_img_offline.png",
+      "size": 334342,
+      "compressed_size": 334342
+    },
+    {
+      "name": "res/drawable-xhdpi/abc_text_select_handle_left_mtrl_light.png",
+      "size": 347,
+      "compressed_size": 347
+    },
+    {
+      "name": "res/drawable-hdpi/video_ic_reload.png",
+      "size": 1153,
+      "compressed_size": 1153
+    },
+    {
+      "name": "res/drawable-xhdpi/side_bar_custom_menu_item_bg.9.png",
+      "size": 3482,
+      "compressed_size": 3482
+    },
+    {
+      "name": "res/drawable-xxhdpi/abc_text_select_handle_right_mtrl_light.png",
+      "size": 448,
+      "compressed_size": 448
+    },
+    {
+      "name": "res/drawable-hdpi/dcloud_record_view_line.png",
+      "size": 136,
+      "compressed_size": 136
+    },
+    {
+      "name": "res/drawable-hdpi/abc_ic_menu_share_mtrl_alpha.png",
+      "size": 791,
+      "compressed_size": 791
+    },
+    {
+      "name": "res/drawable-hdpi/notification_bg_normal.9.png",
+      "size": 212,
+      "compressed_size": 212
+    },
+    {
+      "name": "assets/apps/__UNI__8F6C3B7/www/assets/do-practice-icon.1ad25616.png",
+      "size": 6780,
+      "compressed_size": 6780
+    },
+    {
+      "name": "res/drawable-mdpi/notification_bg_normal_pressed.9.png",
+      "size": 229,
+      "compressed_size": 229
+    },
+    {
+      "name": "res/drawable/dcloud_ad_actionsheet_bottom_pressed.9.png",
+      "size": 335,
+      "compressed_size": 335
+    },
+    {
+      "name": "assets/apps/__UNI__8F6C3B7/www/assets/new-feature-header-bg.985de965.png",
+      "size": 26537,
+      "compressed_size": 26537
+    },
+    {
+      "name": "res/mipmap-xhdpi/image_ic_undo_disable.png",
+      "size": 460,
+      "compressed_size": 460
+    },
+    {
+      "name": "res/drawable-xhdpi/abc_btn_radio_to_on_mtrl_000.png",
+      "size": 830,
+      "compressed_size": 830
+    },
+    {
+      "name": "res/mipmap-xhdpi/image_ic_delete.png",
+      "size": 453,
+      "compressed_size": 453
+    },
+    {
+      "name": "res/drawable-hdpi/dcloud_right_arrow.png",
+      "size": 651,
+      "compressed_size": 651
+    },
+    {
+      "name": "res/drawable-xxhdpi/abc_tab_indicator_mtrl_alpha.9.png",
+      "size": 224,
+      "compressed_size": 224
+    },
+    {
+      "name": "res/mipmap-xxxhdpi/ic_launcher.png",
+      "size": 18503,
+      "compressed_size": 18503
+    },
+    {
+      "name": "res/drawable-xxhdpi/abc_scrubber_control_to_pressed_mtrl_005.png",
+      "size": 810,
+      "compressed_size": 810
+    },
+    {
+      "name": "res/drawable-xxxhdpi/abc_text_select_handle_left_mtrl_dark.png",
+      "size": 550,
+      "compressed_size": 550
+    },
+    {
+      "name": "res/mipmap-xhdpi/dcloud_gallery_edit_mosaic.png",
+      "size": 630,
+      "compressed_size": 630
+    },
+    {
+      "name": "res/drawable-xxhdpi/icon_scan_qr.png",
+      "size": 1879,
+      "compressed_size": 1879
+    },
+    {
+      "name": "res/drawable-hdpi/video_screen_lock.png",
+      "size": 2005,
+      "compressed_size": 2005
+    },
+    {
+      "name": "res/drawable-hdpi/video_ic_video_play.png",
+      "size": 399,
+      "compressed_size": 399
+    },
+    {
+      "name": "assets/apps/__UNI__8F6C3B7/www/assets/user_avatar.621b1ea5.png",
+      "size": 7578,
+      "compressed_size": 7578
+    },
+    {
+      "name": "res/drawable/dcloud_shortcut_guide_meizu.gif",
+      "size": 35976,
+      "compressed_size": 35976
+    },
+    {
+      "name": "res/drawable-hdpi/abc_menu_hardkey_panel_mtrl_mult.9.png",
+      "size": 1203,
+      "compressed_size": 1203
+    },
+    {
+      "name": "res/drawable-xxxhdpi/abc_ic_star_half_black_36dp.png",
+      "size": 1328,
+      "compressed_size": 1328
+    },
+    {
+      "name": "res/drawable-xxxhdpi/abc_btn_switch_to_on_mtrl_00001.9.png",
+      "size": 2706,
+      "compressed_size": 2706
+    },
+    {
+      "name": "assets/apps/__UNI__8F6C3B7/www/assets/empty-wrong.44f864cb.png",
+      "size": 14231,
+      "compressed_size": 14231
+    },
+    {
+      "name": "res/drawable-xxhdpi/home_icon_offline.png",
+      "size": 6992,
+      "compressed_size": 6992
+    },
+    {
+      "name": "res/drawable-mdpi/abc_ic_star_half_black_16dp.png",
+      "size": 253,
+      "compressed_size": 253
+    },
+    {
+      "name": "res/drawable-xxhdpi/abc_scrubber_primary_mtrl_alpha.9.png",
+      "size": 228,
+      "compressed_size": 228
+    },
+    {
+      "name": "assets/apps/__UNI__8F6C3B7/www/assets/ai-practice-complex.576aa5d9.png",
+      "size": 253024,
+      "compressed_size": 253024
+    },
+    {
+      "name": "res/drawable-xxhdpi/abc_text_select_handle_middle_mtrl_light.png",
+      "size": 1134,
+      "compressed_size": 1134
+    },
+    {
+      "name": "res/drawable-mdpi/abc_text_select_handle_left_mtrl_dark.png",
+      "size": 237,
+      "compressed_size": 237
+    },
+    {
+      "name": "res/drawable/dcloud_ad_actionsheet_middle_pressed.9.png",
+      "size": 237,
+      "compressed_size": 237
+    },
+    {
+      "name": "res/drawable/dcloud_shortcut_guide_xiaomi.gif",
+      "size": 52440,
+      "compressed_size": 52440
+    },
+    {
+      "name": "assets/apps/__UNI__8F6C3B7/www/assets/ai-practice-async.ea35be61.png",
+      "size": 261533,
+      "compressed_size": 261533
+    },
+    {
+      "name": "res/mipmap-xxxhdpi/dcloud_gallery_edit_rotate.png",
+      "size": 1415,
+      "compressed_size": 1415
+    },
+    {
+      "name": "res/drawable-xxhdpi/home_icon_update.png",
+      "size": 11374,
+      "compressed_size": 11374
+    },
+    {
+      "name": "res/drawable-xxxhdpi/abc_ic_star_black_48dp.png",
+      "size": 2519,
+      "compressed_size": 2519
+    },
+    {
+      "name": "res/drawable-xxxhdpi/abc_ic_menu_copy_mtrl_am_alpha.png",
+      "size": 400,
+      "compressed_size": 400
+    },
+    {
+      "name": "res/drawable/dcloud_gallery_ic_back.png",
+      "size": 910,
+      "compressed_size": 910
+    },
+    {
+      "name": "res/mipmap-xhdpi/dcloud_gallery_edit_rotate.png",
+      "size": 941,
+      "compressed_size": 941
+    },
+    {
+      "name": "res/drawable-xxhdpi/abc_btn_check_to_on_mtrl_000.png",
+      "size": 368,
+      "compressed_size": 368
+    },
+    {
+      "name": "res/drawable-hdpi/abc_ic_star_half_black_36dp.png",
+      "size": 621,
+      "compressed_size": 621
+    },
+    {
+      "name": "res/drawable-hdpi/abc_text_select_handle_right_mtrl_dark.png",
+      "size": 277,
+      "compressed_size": 277
+    },
+    {
+      "name": "res/drawable-xhdpi/abc_scrubber_control_to_pressed_mtrl_000.png",
+      "size": 398,
+      "compressed_size": 398
+    },
+    {
+      "name": "res/drawable-xxxhdpi/abc_ic_menu_cut_mtrl_alpha.png",
+      "size": 1171,
+      "compressed_size": 1171
+    },
+    {
+      "name": "res/drawable-ldrtl-xhdpi/abc_spinner_mtrl_am_alpha.9.png",
+      "size": 503,
+      "compressed_size": 503
+    },
+    {
+      "name": "res/drawable-ldrtl-xxxhdpi/abc_ic_menu_cut_mtrl_alpha.png",
+      "size": 1179,
+      "compressed_size": 1179
+    },
+    {
+      "name": "res/drawable-xxhdpi/abc_text_select_handle_middle_mtrl_dark.png",
+      "size": 1134,
+      "compressed_size": 1134
+    },
+    {
+      "name": "res/drawable-xxhdpi/dcloud_gallery_permission_add.png",
+      "size": 1537,
+      "compressed_size": 1537
+    },
+    {
+      "name": "res/drawable-xhdpi/side_bar_close.png",
+      "size": 675,
+      "compressed_size": 675
+    },
+    {
+      "name": "res/drawable-mdpi/notification_bg_low_pressed.9.png",
+      "size": 229,
+      "compressed_size": 229
+    },
+    {
+      "name": "res/drawable-mdpi/abc_btn_switch_to_on_mtrl_00001.9.png",
+      "size": 838,
+      "compressed_size": 838
+    },
+    {
+      "name": "res/drawable-hdpi/abc_ic_commit_search_api_mtrl_alpha.png",
+      "size": 225,
+      "compressed_size": 225
+    },
+    {
+      "name": "assets/apps/__UNI__8F6C3B7/www/assets/data-detail-popup-close-icon.51022fef.png",
+      "size": 2107,
+      "compressed_size": 2107
+    },
+    {
+      "name": "res/drawable-hdpi/video_ic_center_play.png",
+      "size": 393,
+      "compressed_size": 393
+    },
+    {
+      "name": "res/drawable-xxhdpi/abc_spinner_mtrl_am_alpha.9.png",
+      "size": 638,
+      "compressed_size": 638
+    },
+    {
+      "name": "res/drawable-xxhdpi/abc_list_divider_mtrl_alpha.9.png",
+      "size": 171,
+      "compressed_size": 171
+    },
+    {
+      "name": "res/drawable-hdpi/abc_btn_switch_to_on_mtrl_00001.9.png",
+      "size": 1253,
+      "compressed_size": 1253
+    },
+    {
+      "name": "res/drawable-hdpi/abc_text_select_handle_middle_mtrl_dark.png",
+      "size": 653,
+      "compressed_size": 653
+    },
+    {
+      "name": "res/drawable-mdpi/abc_text_select_handle_right_mtrl_light.png",
+      "size": 223,
+      "compressed_size": 223
+    },
+    {
+      "name": "res/drawable-hdpi/weex_video_ic_fullscreen.png",
+      "size": 440,
+      "compressed_size": 440
+    },
+    {
+      "name": "res/drawable-xxhdpi/abc_btn_check_to_on_mtrl_015.png",
+      "size": 724,
+      "compressed_size": 724
+    },
+    {
+      "name": "res/drawable-xxhdpi/abc_ic_star_half_black_48dp.png",
+      "size": 1328,
+      "compressed_size": 1328
+    },
+    {
+      "name": "assets/apps/__UNI__8F6C3B7/www/assets/p1.42b5cc5d.png",
+      "size": 19990,
+      "compressed_size": 19990
+    },
+    {
+      "name": "res/drawable-mdpi/abc_switch_track_mtrl_alpha.9.png",
+      "size": 484,
+      "compressed_size": 484
+    },
+    {
+      "name": "res/drawable-mdpi/abc_textfield_activated_mtrl_alpha.9.png",
+      "size": 208,
+      "compressed_size": 208
+    },
+    {
+      "name": "res/drawable-xhdpi/abc_ic_star_half_black_36dp.png",
+      "size": 783,
+      "compressed_size": 783
+    },
+    {
+      "name": "res/drawable-xhdpi/side_bar_refresh.png",
+      "size": 852,
+      "compressed_size": 852
+    },
+    {
+      "name": "res/drawable-xxhdpi/abc_btn_switch_to_on_mtrl_00012.9.png",
+      "size": 2804,
+      "compressed_size": 2804
+    },
+    {
+      "name": "res/drawable-hdpi/abc_ic_star_half_black_16dp.png",
+      "size": 349,
+      "compressed_size": 349
+    },
+    {
+      "name": "res/mipmap-xxhdpi/dcloud_gallery_edit_mosaic.png",
+      "size": 796,
+      "compressed_size": 796
+    },
+    {
+      "name": "res/drawable-xhdpi/side_bar_custom_menu_item_line.9.png",
+      "size": 209,
+      "compressed_size": 209
+    },
+    {
+      "name": "res/drawable-hdpi/video_ic_fullscreen_exit.png",
+      "size": 579,
+      "compressed_size": 579
+    },
+    {
+      "name": "res/drawable-xxxhdpi/abc_ic_menu_selectall_mtrl_alpha.png",
+      "size": 388,
+      "compressed_size": 388
+    },
+    {
+      "name": "assets/apps/__UNI__8F6C3B7/www/assets/good-practice-bg.9164701b.png",
+      "size": 46948,
+      "compressed_size": 46948
+    },
+    {
+      "name": "res/drawable-hdpi/scan_flashlight_normal.png",
+      "size": 574,
+      "compressed_size": 574
+    },
+    {
+      "name": "res/drawable-hdpi/weex_video_ic_muteon.png",
+      "size": 1000,
+      "compressed_size": 1000
+    },
+    {
+      "name": "res/drawable-xhdpi/notification_bg_low_pressed.9.png",
+      "size": 251,
+      "compressed_size": 251
+    },
+    {
+      "name": "res/drawable-mdpi/abc_scrubber_control_off_mtrl_alpha.png",
+      "size": 213,
+      "compressed_size": 213
+    },
+    {
+      "name": "assets/apps/__UNI__8F6C3B7/www/assets/p2.4fcd6182.png",
+      "size": 163272,
+      "compressed_size": 163272
+    },
+    {
+      "name": "res/drawable-xxhdpi/scan_aimingbox_ru.png",
+      "size": 125,
+      "compressed_size": 125
+    },
+    {
+      "name": "res/drawable-mdpi/notification_bg_normal.9.png",
+      "size": 215,
+      "compressed_size": 215
+    },
+    {
+      "name": "res/drawable-hdpi/download_cancel_normal.png",
+      "size": 1155,
+      "compressed_size": 1155
+    },
+    {
+      "name": "assets/apps/__UNI__8F6C3B7/www/assets/no-network-icon.99d09d98.png",
+      "size": 36861,
+      "compressed_size": 36861
+    },
+    {
+      "name": "res/mipmap-xxxhdpi/image_ic_delete.png",
+      "size": 797,
+      "compressed_size": 797
+    },
+    {
+      "name": "res/drawable-ldrtl-hdpi/abc_ic_menu_cut_mtrl_alpha.png",
+      "size": 584,
+      "compressed_size": 584
+    },
+    {
+      "name": "res/drawable-xxxhdpi/abc_text_select_handle_right_mtrl_dark.png",
+      "size": 553,
+      "compressed_size": 553
+    },
+    {
+      "name": "res/drawable-hdpi/video_screen_unlock.png",
+      "size": 1879,
+      "compressed_size": 1879
+    },
+    {
+      "name": "res/drawable-xxhdpi/ic_selected.png",
+      "size": 895,
+      "compressed_size": 895
+    },
+    {
+      "name": "res/drawable-xxhdpi/icon_torch_off.png",
+      "size": 2678,
+      "compressed_size": 2678
+    },
+    {
+      "name": "res/drawable-mdpi/abc_ic_star_black_36dp.png",
+      "size": 708,
+      "compressed_size": 708
+    },
+    {
+      "name": "res/drawable-xxxhdpi/abc_switch_track_mtrl_alpha.9.png",
+      "size": 881,
+      "compressed_size": 881
+    },
+    {
+      "name": "assets/apps/__UNI__8F6C3B7/www/assets/holiday-sprint-winter.bcfc4e16.png",
+      "size": 87465,
+      "compressed_size": 87465
+    },
+    {
+      "name": "res/drawable-mdpi/abc_ic_star_half_black_36dp.png",
+      "size": 473,
+      "compressed_size": 473
+    },
+    {
+      "name": "res/drawable-xhdpi/notification_bg_low_normal.9.png",
+      "size": 221,
+      "compressed_size": 221
+    },
+    {
+      "name": "res/drawable-hdpi/abc_ic_menu_paste_mtrl_am_alpha.png",
+      "size": 359,
+      "compressed_size": 359
+    },
+    {
+      "name": "res/drawable-xhdpi/notify_panel_notification_icon_bg.png",
+      "size": 99,
+      "compressed_size": 99
+    },
+    {
+      "name": "res/drawable-xxhdpi/ic_video_bg.png",
+      "size": 89515,
+      "compressed_size": 89515
+    },
+    {
+      "name": "res/drawable-hdpi/abc_textfield_default_mtrl_alpha.9.png",
+      "size": 219,
+      "compressed_size": 219
+    },
+    {
+      "name": "assets/apps/__UNI__8F6C3B7/www/static/img/dropdown.png",
+      "size": 273,
+      "compressed_size": 273
+    },
+    {
+      "name": "res/drawable-xhdpi/abc_list_divider_mtrl_alpha.9.png",
+      "size": 167,
+      "compressed_size": 167
+    },
+    {
+      "name": "res/drawable-hdpi/abc_btn_check_to_on_mtrl_015.png",
+      "size": 548,
+      "compressed_size": 548
+    },
+    {
+      "name": "res/drawable-xhdpi/side_bar_openbar.png",
+      "size": 258,
+      "compressed_size": 258
+    },
+    {
+      "name": "res/drawable-mdpi/notification_bg_low_normal.9.png",
+      "size": 215,
+      "compressed_size": 215
+    },
+    {
+      "name": "res/drawable-xxhdpi/abc_list_longpressed_holo.9.png",
+      "size": 230,
+      "compressed_size": 230
+    },
+    {
+      "name": "res/drawable-xxhdpi/torch_off.webp",
+      "size": 416,
+      "compressed_size": 416
+    },
+    {
+      "name": "assets/apps/__UNI__8F6C3B7/www/assets/notebook.9ae62e7c.png",
+      "size": 14953,
+      "compressed_size": 14953
+    },
+    {
+      "name": "res/drawable-mdpi/abc_list_selector_disabled_holo_dark.9.png",
+      "size": 240,
+      "compressed_size": 240
+    },
+    {
+      "name": "res/drawable-ldrtl-hdpi/abc_spinner_mtrl_am_alpha.9.png",
+      "size": 416,
+      "compressed_size": 416
+    },
+    {
+      "name": "res/drawable-xxhdpi/scan_aimingbox_rd.png",
+      "size": 128,
+      "compressed_size": 128
+    },
+    {
+      "name": "assets/uni-uts/uni-prompt/toast_error.png",
+      "size": 5842,
+      "compressed_size": 5842
+    },
+    {
+      "name": "assets/uni-uts/uni-prompt/toast_success.png",
+      "size": 2021,
+      "compressed_size": 2021
+    },
+    {
+      "name": "assets/apps/__UNI__8F6C3B7/www/assets/knowledge-course-offline.17b65c88.png",
+      "size": 85764,
+      "compressed_size": 85764
+    },
+    {
+      "name": "res/drawable-xhdpi/abc_ab_share_pack_mtrl_alpha.9.png",
+      "size": 296,
+      "compressed_size": 296
+    },
+    {
+      "name": "res/drawable-mdpi/abc_cab_background_top_mtrl_alpha.9.png",
+      "size": 240,
+      "compressed_size": 240
+    },
+    {
+      "name": "res/mipmap-xxhdpi/dcloud_gallery_edit_rotate.png",
+      "size": 1237,
+      "compressed_size": 1237
+    },
+    {
+      "name": "res/drawable-hdpi/dcloud_left_arrow.png",
+      "size": 655,
+      "compressed_size": 655
+    },
+    {
+      "name": "res/mipmap-xxxhdpi/dcloud_gallery_edit_back.png",
+      "size": 1742,
+      "compressed_size": 1742
+    },
+    {
+      "name": "res/drawable-hdpi/video_ic_video_pause.png",
+      "size": 238,
+      "compressed_size": 238
+    },
+    {
+      "name": "assets/apps/__UNI__8F6C3B7/www/assets/clock.69e36bf0.png",
+      "size": 10693,
+      "compressed_size": 10693
+    },
+    {
+      "name": "assets/apps/__UNI__8F6C3B7/www/assets/no-data-icon.5dfd042e.png",
+      "size": 15543,
+      "compressed_size": 15543
+    },
+    {
+      "name": "res/drawable-xxhdpi/dcloud_assistan_loc.png",
+      "size": 691,
+      "compressed_size": 691
+    },
+    {
+      "name": "res/drawable-xxhdpi/ic_flash_off.webp",
+      "size": 588,
+      "compressed_size": 588
+    },
+    {
+      "name": "res/drawable-xxhdpi/scan_window_corner_right_bottom.png",
+      "size": 128,
+      "compressed_size": 128
+    },
+    {
+      "name": "assets/apps/__UNI__8F6C3B7/www/assets/ai-practice-learn-data.733b25cf.png",
+      "size": 74087,
+      "compressed_size": 74087
+    },
+    {
+      "name": "res/drawable-mdpi/abc_scrubber_track_mtrl_alpha.9.png",
+      "size": 223,
+      "compressed_size": 223
+    },
+    {
+      "name": "res/drawable-hdpi/abc_list_selector_disabled_holo_dark.9.png",
+      "size": 247,
+      "compressed_size": 247
+    },
+    {
+      "name": "res/drawable-xxhdpi/splash.png",
+      "size": 6835,
+      "compressed_size": 6835
+    },
+    {
+      "name": "res/drawable-xxxhdpi/abc_tab_indicator_mtrl_alpha.9.png",
+      "size": 223,
+      "compressed_size": 223
+    },
+    {
+      "name": "res/drawable-xhdpi/dcloud_recent.png",
+      "size": 5038,
+      "compressed_size": 5038
+    },
+    {
+      "name": "res/mipmap-xxxhdpi/dcloud_gallery_edit_ok.png",
+      "size": 1416,
+      "compressed_size": 1416
+    },
+    {
+      "name": "assets/apps/__UNI__8F6C3B7/www/assets/calculator.d8742088.png",
+      "size": 9443,
+      "compressed_size": 9443
+    },
+    {
+      "name": "res/mipmap-xhdpi/dcloud_gallery_edit_revert.png",
+      "size": 771,
+      "compressed_size": 771
+    },
+    {
+      "name": "assets/apps/__UNI__8F6C3B7/www/assets/loading-icon.93fe6b86.png",
+      "size": 2688,
+      "compressed_size": 2688
+    },
+    {
+      "name": "assets/apps/__UNI__8F6C3B7/www/assets/setting.59602f1a.png",
+      "size": 10443,
+      "compressed_size": 10443
+    },
+    {
+      "name": "res/drawable-xhdpi/abc_scrubber_primary_mtrl_alpha.9.png",
+      "size": 234,
+      "compressed_size": 234
+    },
+    {
+      "name": "res/drawable-xhdpi/abc_textfield_search_default_mtrl_alpha.9.png",
+      "size": 215,
+      "compressed_size": 215
+    },
+    {
+      "name": "res/drawable-xhdpi/abc_cab_background_top_mtrl_alpha.9.png",
+      "size": 250,
+      "compressed_size": 250
+    },
+    {
+      "name": "res/drawable-xxhdpi/abc_list_pressed_holo_light.9.png",
+      "size": 230,
+      "compressed_size": 230
+    },
+    {
+      "name": "res/drawable-xhdpi/abc_list_pressed_holo_dark.9.png",
+      "size": 229,
+      "compressed_size": 229
+    },
+    {
+      "name": "res/mipmap-xxhdpi/dcloud_gallery_edit_clip.png",
+      "size": 412,
+      "compressed_size": 412
+    },
+    {
+      "name": "res/drawable-hdpi/weex_video_ic_volume_on.png",
+      "size": 860,
+      "compressed_size": 860
+    },
+    {
+      "name": "res/drawable-hdpi/abc_btn_check_to_on_mtrl_000.png",
+      "size": 305,
+      "compressed_size": 305
+    },
+    {
+      "name": "assets/apps/__UNI__8F6C3B7/www/static/img/spinner.gif",
+      "size": 84460,
+      "compressed_size": 84460
+    },
+    {
+      "name": "res/mipmap-xhdpi/dcloud_gallery_edit_clip.png",
+      "size": 326,
+      "compressed_size": 326
+    },
+    {
+      "name": "res/drawable-xxhdpi/ic_video_top_shadow.png",
+      "size": 154,
+      "compressed_size": 154
+    },
+    {
+      "name": "res/drawable-xhdpi/dcloud_gallery_default_image.png",
+      "size": 687,
+      "compressed_size": 687
+    },
+    {
+      "name": "res/drawable-hdpi/dcloud_snow_black.png",
+      "size": 5359,
+      "compressed_size": 5359
+    },
+    {
+      "name": "res/drawable-ldrtl-mdpi/abc_ic_menu_copy_mtrl_am_alpha.png",
+      "size": 173,
+      "compressed_size": 173
+    },
+    {
+      "name": "res/drawable-xxhdpi/abc_ic_star_black_16dp.png",
+      "size": 892,
+      "compressed_size": 892
+    },
+    {
+      "name": "res/drawable-mdpi/abc_btn_check_to_on_mtrl_000.png",
+      "size": 288,
+      "compressed_size": 288
+    },
+    {
+      "name": "res/drawable-xhdpi/abc_text_select_handle_middle_mtrl_light.png",
+      "size": 921,
+      "compressed_size": 921
+    },
+    {
+      "name": "res/drawable-xxhdpi/scan_window_corner_left_top.png",
+      "size": 125,
+      "compressed_size": 125
+    },
+    {
+      "name": "res/drawable-hdpi/abc_popup_background_mtrl_mult.9.png",
+      "size": 1493,
+      "compressed_size": 1493
+    },
+    {
+      "name": "assets/apps/__UNI__8F6C3B7/www/assets/all.db3bdbc7.png",
+      "size": 10432,
+      "compressed_size": 10432
+    },
+    {
+      "name": "res/drawable-hdpi/video_ic_fast_forward.png",
+      "size": 453,
+      "compressed_size": 453
+    },
+    {
+      "name": "assets/apps/__UNI__8F6C3B7/www/assets/ai-testing-record-icon.e05a1ae2.png",
+      "size": 702,
+      "compressed_size": 702
+    },
+    {
+      "name": "res/drawable-ldrtl-hdpi/abc_ic_menu_copy_mtrl_am_alpha.png",
+      "size": 279,
+      "compressed_size": 279
+    },
+    {
+      "name": "res/drawable-xhdpi/abc_ic_commit_search_api_mtrl_alpha.png",
+      "size": 325,
+      "compressed_size": 325
+    },
+    {
+      "name": "res/drawable-ldrtl-xxhdpi/abc_ic_menu_cut_mtrl_alpha.png",
+      "size": 932,
+      "compressed_size": 932
+    },
+    {
+      "name": "res/drawable-ldrtl-xxhdpi/abc_ic_menu_copy_mtrl_am_alpha.png",
+      "size": 344,
+      "compressed_size": 344
+    },
+    {
+      "name": "res/drawable-xhdpi/abc_list_selector_disabled_holo_light.9.png",
+      "size": 254,
+      "compressed_size": 254
+    },
+    {
+      "name": "res/drawable-xhdpi/abc_btn_check_to_on_mtrl_015.png",
+      "size": 555,
+      "compressed_size": 555
+    },
+    {
+      "name": "res/drawable-hdpi/abc_textfield_search_activated_mtrl_alpha.9.png",
+      "size": 206,
+      "compressed_size": 206
+    },
+    {
+      "name": "assets/apps/__UNI__8F6C3B7/www/assets/cover.a60f8792.png",
+      "size": 71242,
+      "compressed_size": 71242
+    },
+    {
+      "name": "res/drawable-xhdpi/abc_ic_star_black_48dp.png",
+      "size": 1578,
+      "compressed_size": 1578
+    },
+    {
+      "name": "res/mipmap-xxxhdpi/dcloud_gallery_edit_doodle.png",
+      "size": 1487,
+      "compressed_size": 1487
+    },
+    {
+      "name": "assets/apps/__UNI__8F6C3B7/www/static/img/user_avatar.png",
+      "size": 3376,
+      "compressed_size": 3376
+    },
+    {
+      "name": "res/drawable-xhdpi/abc_text_select_handle_right_mtrl_dark.png",
+      "size": 344,
+      "compressed_size": 344
+    },
+    {
+      "name": "res/drawable-hdpi/scan_flashlight_effect.png",
+      "size": 574,
+      "compressed_size": 574
+    },
+    {
+      "name": "res/drawable-xhdpi/side_bar_favorite.png",
+      "size": 1014,
+      "compressed_size": 1014
+    },
+    {
+      "name": "res/drawable-xxhdpi/icon_delete.png",
+      "size": 655,
+      "compressed_size": 655
+    },
+    {
+      "name": "res/drawable-xxhdpi/icon_refresh.png",
+      "size": 1356,
+      "compressed_size": 1356
+    },
+    {
+      "name": "res/drawable-xxxhdpi/abc_text_select_handle_right_mtrl_light.png",
+      "size": 553,
+      "compressed_size": 553
+    },
+    {
+      "name": "res/mipmap-xxhdpi/image_ic_undo_disable.png",
+      "size": 593,
+      "compressed_size": 593
+    },
+    {
+      "name": "res/drawable-xxhdpi/abc_text_select_handle_left_mtrl_dark.png",
+      "size": 444,
+      "compressed_size": 444
+    },
+    {
+      "name": "res/drawable-xxhdpi/scan_from_gallery_pressed.png",
+      "size": 615,
+      "compressed_size": 615
+    },
+    {
+      "name": "res/drawable-hdpi/video_ic_volume_on.png",
+      "size": 860,
+      "compressed_size": 860
+    },
+    {
+      "name": "res/drawable-mdpi/abc_ic_star_half_black_48dp.png",
+      "size": 584,
+      "compressed_size": 584
+    },
+    {
+      "name": "res/drawable-xxxhdpi/abc_scrubber_control_to_pressed_mtrl_005.png",
+      "size": 958,
+      "compressed_size": 958
+    },
+    {
+      "name": "res/mipmap-xhdpi/image_ic_adjust.png",
+      "size": 601,
+      "compressed_size": 601
+    },
+    {
+      "name": "res/drawable-hdpi/abc_ic_menu_cut_mtrl_alpha.png",
+      "size": 583,
+      "compressed_size": 583
+    },
+    {
+      "name": "res/drawable-xhdpi/abc_switch_track_mtrl_alpha.9.png",
+      "size": 758,
+      "compressed_size": 758
+    },
+    {
+      "name": "res/drawable-mdpi/abc_list_longpressed_holo.9.png",
+      "size": 229,
+      "compressed_size": 229
+    },
+    {
+      "name": "res/drawable-xxhdpi/ic_splash.png",
+      "size": 1859,
+      "compressed_size": 1859
+    },
+    {
+      "name": "res/drawable-xhdpi/side_bar_bg.9.png",
+      "size": 2377,
+      "compressed_size": 2377
+    },
+    {
+      "name": "res/drawable-xxhdpi/abc_ic_star_half_black_36dp.png",
+      "size": 1101,
+      "compressed_size": 1101
+    },
+    {
+      "name": "assets/apps/__UNI__8F6C3B7/www/assets/tabs-item-icon.5eee9a91.png",
+      "size": 443,
+      "compressed_size": 443
+    },
+    {
+      "name": "res/drawable-hdpi/abc_list_focused_holo.9.png",
+      "size": 248,
+      "compressed_size": 248
+    },
+    {
+      "name": "res/drawable-mdpi/abc_textfield_search_default_mtrl_alpha.9.png",
+      "size": 207,
+      "compressed_size": 207
+    },
+    {
+      "name": "res/drawable-xhdpi/abc_ic_star_half_black_16dp.png",
+      "size": 431,
+      "compressed_size": 431
+    },
+    {
+      "name": "res/drawable/dcloud_gallery_btn_unselected.png",
+      "size": 170,
+      "compressed_size": 170
+    },
+    {
+      "name": "assets/apps/__UNI__8F6C3B7/www/assets/wifi.6ab0adf2.png",
+      "size": 1203,
+      "compressed_size": 1203
+    },
+    {
+      "name": "res/drawable-xhdpi/abc_textfield_default_mtrl_alpha.9.png",
+      "size": 212,
+      "compressed_size": 212
+    },
+    {
+      "name": "res/drawable-ldrtl-xxhdpi/abc_spinner_mtrl_am_alpha.9.png",
+      "size": 638,
+      "compressed_size": 638
+    },
+    {
+      "name": "assets/apps/__UNI__8F6C3B7/www/__uniappsuccess.png",
+      "size": 2021,
+      "compressed_size": 2021
+    },
+    {
+      "name": "assets/apps/__UNI__8F6C3B7/www/assets/ai-testing-semester.29f2cef0.png",
+      "size": 201769,
+      "compressed_size": 201769
+    },
+    {
+      "name": "res/mipmap-xxhdpi/dcloud_gallery_edit_back.png",
+      "size": 1537,
+      "compressed_size": 1537
+    },
+    {
+      "name": "res/drawable-mdpi/abc_tab_indicator_mtrl_alpha.9.png",
+      "size": 216,
+      "compressed_size": 216
+    },
+    {
+      "name": "res/drawable-ldrtl-xhdpi/abc_ic_menu_cut_mtrl_alpha.png",
+      "size": 690,
+      "compressed_size": 690
+    },
+    {
+      "name": "res/drawable-xhdpi/dcloud_actionsheet_bottom_pressed.9.png",
+      "size": 335,
+      "compressed_size": 335
+    },
+    {
+      "name": "res/drawable-mdpi/abc_ic_menu_selectall_mtrl_alpha.png",
+      "size": 185,
+      "compressed_size": 185
+    },
+    {
+      "name": "res/drawable-mdpi/abc_popup_background_mtrl_mult.9.png",
+      "size": 1224,
+      "compressed_size": 1224
+    },
+    {
+      "name": "res/drawable-hdpi/abc_textfield_activated_mtrl_alpha.9.png",
+      "size": 209,
+      "compressed_size": 209
+    },
+    {
+      "name": "res/drawable-xxhdpi/abc_scrubber_track_mtrl_alpha.9.png",
+      "size": 228,
+      "compressed_size": 228
+    },
+    {
+      "name": "res/drawable-xhdpi/abc_btn_switch_to_on_mtrl_00001.9.png",
+      "size": 1728,
+      "compressed_size": 1728
+    },
+    {
+      "name": "assets/apps/__UNI__8F6C3B7/www/assets/gallery.72bea98a.png",
+      "size": 10575,
+      "compressed_size": 10575
+    },
+    {
+      "name": "res/drawable-mdpi/abc_ic_star_black_16dp.png",
+      "size": 359,
+      "compressed_size": 359
+    },
+    {
+      "name": "res/drawable-xxxhdpi/abc_btn_check_to_on_mtrl_000.png",
+      "size": 294,
+      "compressed_size": 294
+    },
+    {
+      "name": "res/mipmap-xxxhdpi/dcloud_gallery_edit_mosaic.png",
+      "size": 946,
+      "compressed_size": 946
+    },
+    {
+      "name": "res/drawable-hdpi/weex_video_ic_volume_off.png",
+      "size": 950,
+      "compressed_size": 950
+    },
+    {
+      "name": "res/drawable-xxhdpi/abc_popup_background_mtrl_mult.9.png",
+      "size": 3075,
+      "compressed_size": 3075
+    },
+    {
+      "name": "res/drawable-ldpi/dcloud_gallery_permission_add.png",
+      "size": 316,
+      "compressed_size": 316
+    },
+    {
+      "name": "res/drawable-hdpi/abc_switch_track_mtrl_alpha.9.png",
+      "size": 544,
+      "compressed_size": 544
+    },
+    {
+      "name": "res/drawable/dcloud_ad_actionsheet_single_pressed.9.png",
+      "size": 369,
+      "compressed_size": 369
+    },
+    {
+      "name": "res/drawable-mdpi/abc_btn_radio_to_on_mtrl_015.png",
+      "size": 492,
+      "compressed_size": 492
+    },
+    {
+      "name": "res/drawable-xhdpi/dcloud_gallery_default_check.png",
+      "size": 941,
+      "compressed_size": 941
+    },
+    {
+      "name": "res/drawable-xxhdpi/ic_video_pause.webp",
+      "size": 54,
+      "compressed_size": 54
+    },
+    {
+      "name": "res/drawable-hdpi/abc_scrubber_primary_mtrl_alpha.9.png",
+      "size": 232,
+      "compressed_size": 232
+    },
+    {
+      "name": "res/raw/beep.ogg",
+      "size": 8376,
+      "compressed_size": 8376
+    },
+    {
+      "name": "res/mipmap-xhdpi/dcloud_gallery_edit_ok.png",
+      "size": 839,
+      "compressed_size": 839
+    },
+    {
+      "name": "res/drawable-xxhdpi/ic_seek_dot.webp",
+      "size": 608,
+      "compressed_size": 608
+    },
+    {
+      "name": "res/drawable-hdpi/scan_ray.png",
+      "size": 2759,
+      "compressed_size": 2759
+    },
+    {
+      "name": "res/drawable-hdpi/abc_list_selector_disabled_holo_light.9.png",
+      "size": 247,
+      "compressed_size": 247
+    },
+    {
+      "name": "res/drawable-xhdpi/offline_pin_round.png",
+      "size": 669,
+      "compressed_size": 669
+    },
+    {
+      "name": "res/drawable-xxhdpi/abc_btn_radio_to_on_mtrl_000.png",
+      "size": 1248,
+      "compressed_size": 1248
+    },
+    {
+      "name": "res/drawable-hdpi/abc_scrubber_track_mtrl_alpha.9.png",
+      "size": 223,
+      "compressed_size": 223
+    },
+    {
+      "name": "res/drawable-xxhdpi/abc_ic_menu_selectall_mtrl_alpha.png",
+      "size": 322,
+      "compressed_size": 322
+    },
+    {
+      "name": "res/drawable-hdpi/abc_scrubber_control_to_pressed_mtrl_000.png",
+      "size": 270,
+      "compressed_size": 270
+    },
+    {
+      "name": "res/drawable-xhdpi/abc_btn_radio_to_on_mtrl_015.png",
+      "size": 995,
+      "compressed_size": 995
+    },
+    {
+      "name": "res/drawable-hdpi/abc_ic_star_black_36dp.png",
+      "size": 974,
+      "compressed_size": 974
+    },
+    {
+      "name": "res/drawable-xhdpi/dcloud_as_other_bt_bg.9.png",
+      "size": 3431,
+      "compressed_size": 3431
+    },
+    {
+      "name": "res/drawable-xxhdpi/scan_aimingbox_ld.png",
+      "size": 125,
+      "compressed_size": 125
+    },
+    {
+      "name": "res/mipmap-xxhdpi/dcloud_gallery_edit_revert.png",
+      "size": 1054,
+      "compressed_size": 1054
+    },
+    {
+      "name": "res/mipmap-xxhdpi/image_ic_delete.png",
+      "size": 631,
+      "compressed_size": 631
+    },
+    {
+      "name": "res/mipmap-xxhdpi/image_ic_undo.png",
+      "size": 623,
+      "compressed_size": 623
+    },
+    {
+      "name": "res/drawable-xxhdpi/abc_ic_menu_share_mtrl_alpha.png",
+      "size": 1291,
+      "compressed_size": 1291
+    },
+    {
+      "name": "assets/apps/__UNI__8F6C3B7/www/assets/close-circle.356b27c8.png",
+      "size": 966,
+      "compressed_size": 966
+    },
+    {
+      "name": "res/drawable-hdpi/abc_btn_radio_to_on_mtrl_000.png",
+      "size": 621,
+      "compressed_size": 621
+    },
+    {
+      "name": "res/drawable-xxhdpi/abc_textfield_activated_mtrl_alpha.9.png",
+      "size": 216,
+      "compressed_size": 216
+    },
+    {
+      "name": "res/drawable-hdpi/video_ic_battery_charging.png",
+      "size": 415,
+      "compressed_size": 415
+    },
+    {
+      "name": "res/drawable-xhdpi/dcloud_gallery_permission_add.png",
+      "size": 918,
+      "compressed_size": 918
+    },
+    {
+      "name": "res/drawable-mdpi/abc_spinner_mtrl_am_alpha.9.png",
+      "size": 383,
+      "compressed_size": 383
+    },
+    {
+      "name": "res/drawable-hdpi/weex_video_ic_video_pause.png",
+      "size": 238,
+      "compressed_size": 238
+    },
+    {
+      "name": "res/drawable-xhdpi/dcloud_actionsheet_top_normal.9.png",
+      "size": 351,
+      "compressed_size": 351
+    },
+    {
+      "name": "res/drawable-xhdpi/dcloud_actionsheet_single_pressed.9.png",
+      "size": 369,
+      "compressed_size": 369
+    },
+    {
+      "name": "res/drawable/dcloud_ad_actionsheet_single_normal.9.png",
+      "size": 394,
+      "compressed_size": 394
+    },
+    {
+      "name": "res/drawable-xxhdpi/abc_menu_hardkey_panel_mtrl_mult.9.png",
+      "size": 2405,
+      "compressed_size": 2405
+    },
+    {
+      "name": "res/drawable-xxhdpi/ic_switch_on.png",
+      "size": 3175,
+      "compressed_size": 3175
+    },
+    {
+      "name": "res/drawable-xxhdpi/scan_window_corner_right_top.png",
+      "size": 125,
+      "compressed_size": 125
+    },
+    {
+      "name": "res/drawable-mdpi/abc_menu_hardkey_panel_mtrl_mult.9.png",
+      "size": 841,
+      "compressed_size": 841
+    },
+    {
+      "name": "res/drawable-xxhdpi/icon_back.png",
+      "size": 1503,
+      "compressed_size": 1503
+    },
+    {
+      "name": "res/drawable-hdpi/video_ic_battery.png",
+      "size": 126,
+      "compressed_size": 126
+    },
+    {
+      "name": "res/drawable-xxhdpi/ic_select_all.png",
+      "size": 1490,
+      "compressed_size": 1490
+    },
+    {
+      "name": "res/drawable-xxxhdpi/abc_ic_star_black_16dp.png",
+      "size": 1131,
+      "compressed_size": 1131
+    },
+    {
+      "name": "res/mipmap-xxhdpi/dcloud_gallery_edit_doodle.png",
+      "size": 816,
+      "compressed_size": 816
+    },
+    {
+      "name": "res/mipmap-xxhdpi/image_ic_adjust.png",
+      "size": 751,
+      "compressed_size": 751
+    },
+    {
+      "name": "assets/apps/__UNI__8F6C3B7/www/assets/learn-statistics.561a67a0.png",
+      "size": 108638,
+      "compressed_size": 108638
+    },
+    {
+      "name": "res/drawable-xxhdpi/abc_cab_background_top_mtrl_alpha.9.png",
+      "size": 255,
+      "compressed_size": 255
+    },
+    {
+      "name": "res/mipmap-xxxhdpi/dcloud_gallery_edit_cancel.png",
+      "size": 1408,
+      "compressed_size": 1408
+    },
+    {
+      "name": "res/drawable-xhdpi/abc_ic_star_black_36dp.png",
+      "size": 1234,
+      "compressed_size": 1234
+    },
+    {
+      "name": "res/drawable-xhdpi/shortcut_permission_guide_close.png",
+      "size": 513,
+      "compressed_size": 513
+    },
+    {
+      "name": "res/drawable-xhdpi/abc_scrubber_track_mtrl_alpha.9.png",
+      "size": 224,
+      "compressed_size": 224
+    },
+    {
+      "name": "res/drawable-xxhdpi/abc_list_selector_disabled_holo_light.9.png",
+      "size": 264,
+      "compressed_size": 264
+    },
+    {
+      "name": "res/drawable/weex_error.png",
+      "size": 17345,
+      "compressed_size": 17345
+    },
+    {
+      "name": "assets/apps/__UNI__8F6C3B7/www/assets/back.0dc4e29c.png",
+      "size": 1655,
+      "compressed_size": 1655
+    },
+    {
+      "name": "assets/apps/__UNI__8F6C3B7/www/assets/p3.183f2498.png",
+      "size": 35066,
+      "compressed_size": 35066
+    },
+    {
+      "name": "res/drawable-xhdpi/abc_ic_menu_paste_mtrl_am_alpha.png",
+      "size": 360,
+      "compressed_size": 360
+    },
+    {
+      "name": "res/drawable-xhdpi/sidebar_shortcut.png",
+      "size": 304,
+      "compressed_size": 304
+    },
+    {
+      "name": "res/drawable-xxhdpi/ic_fab.png",
+      "size": 5321,
+      "compressed_size": 5321
+    },
+    {
+      "name": "res/mipmap-xhdpi/image_ic_undo.png",
+      "size": 498,
+      "compressed_size": 498
+    },
+    {
+      "name": "res/mipmap-xxxhdpi/dcloud_gallery_edit_clip.png",
+      "size": 418,
+      "compressed_size": 418
+    },
+    {
+      "name": "res/drawable-hdpi/abc_text_select_handle_left_mtrl_dark.png",
+      "size": 277,
+      "compressed_size": 277
+    },
+    {
+      "name": "assets/apps/__UNI__8F6C3B7/www/assets/ai-text.ae086b2a.png",
+      "size": 1842,
+      "compressed_size": 1842
+    },
+    {
+      "name": "res/drawable-hdpi/video_ic_fast_rewind.png",
+      "size": 469,
+      "compressed_size": 469
+    },
+    {
+      "name": "assets/apps/__UNI__8F6C3B7/www/static/logo.png",
+      "size": 4023,
+      "compressed_size": 4023
+    },
+    {
+      "name": "res/drawable-xxhdpi/err_page.png",
+      "size": 697597,
+      "compressed_size": 697597
+    },
+    {
+      "name": "res/drawable-hdpi/weex_video_ic_fullscreen_exit.png",
+      "size": 416,
+      "compressed_size": 416
+    },
+    {
+      "name": "res/drawable-xxhdpi/ic_online.png",
+      "size": 93887,
+      "compressed_size": 93887
+    },
+    {
+      "name": "res/drawable-xxhdpi/ic_back_pressed.png",
+      "size": 2204,
+      "compressed_size": 2204
+    },
+    {
+      "name": "res/drawable-xhdpi/abc_ic_menu_selectall_mtrl_alpha.png",
+      "size": 238,
+      "compressed_size": 238
+    },
+    {
+      "name": "assets/apps/__UNI__8F6C3B7/www/assets/calendar-triangle-icon.f302b274.png",
+      "size": 283,
+      "compressed_size": 283
+    },
+    {
+      "name": "res/drawable-mdpi/abc_text_select_handle_right_mtrl_dark.png",
+      "size": 223,
+      "compressed_size": 223
+    },
+    {
+      "name": "res/drawable-mdpi/abc_textfield_default_mtrl_alpha.9.png",
+      "size": 209,
+      "compressed_size": 209
+    },
+    {
+      "name": "res/mipmap-xxhdpi/dcloud_gallery_edit_text.png",
+      "size": 952,
+      "compressed_size": 952
+    },
+    {
+      "name": "res/drawable-hdpi/abc_cab_background_top_mtrl_alpha.9.png",
+      "size": 244,
+      "compressed_size": 244
+    },
+    {
+      "name": "res/drawable-xhdpi/abc_textfield_search_activated_mtrl_alpha.9.png",
+      "size": 214,
+      "compressed_size": 214
+    },
+    {
+      "name": "res/drawable-mdpi/notify_panel_notification_icon_bg.png",
+      "size": 93,
+      "compressed_size": 93
+    },
+    {
+      "name": "res/drawable/dcloud_ad_actionsheet_middle_normal.9.png",
+      "size": 237,
+      "compressed_size": 237
+    },
+    {
+      "name": "res/drawable-hdpi/notification_bg_normal_pressed.9.png",
+      "size": 229,
+      "compressed_size": 229
+    },
+    {
+      "name": "res/drawable-xhdpi/abc_popup_background_mtrl_mult.9.png",
+      "size": 2483,
+      "compressed_size": 2483
+    },
+    {
+      "name": "res/drawable-mdpi/abc_ic_commit_search_api_mtrl_alpha.png",
+      "size": 262,
+      "compressed_size": 262
+    },
+    {
+      "name": "res/drawable-xxhdpi/abc_list_pressed_holo_dark.9.png",
+      "size": 230,
+      "compressed_size": 230
+    },
+    {
+      "name": "res/drawable-xxxhdpi/abc_btn_radio_to_on_mtrl_015.png",
+      "size": 1224,
+      "compressed_size": 1224
+    },
+    {
+      "name": "res/drawable-xxhdpi/icon_setting.png",
+      "size": 3322,
+      "compressed_size": 3322
+    },
+    {
+      "name": "res/drawable-hdpi/abc_ic_star_black_48dp.png",
+      "size": 1234,
+      "compressed_size": 1234
+    },
+    {
+      "name": "assets/apps/__UNI__8F6C3B7/www/assets/ai-practice-simulation.760d59f2.png",
+      "size": 158426,
+      "compressed_size": 158426
+    },
+    {
+      "name": "res/drawable-hdpi/abc_scrubber_control_off_mtrl_alpha.png",
+      "size": 257,
+      "compressed_size": 257
+    },
+    {
+      "name": "assets/apps/__UNI__8F6C3B7/www/static/font_2408161_k6f9z2h5g19.ttf",
+      "size": 33616,
+      "compressed_size": 18548
+    },
+    {
+      "name": "res/drawable-xhdpi/abc_ic_menu_cut_mtrl_alpha.png",
+      "size": 692,
+      "compressed_size": 692
+    },
+    {
+      "name": "res/drawable-hdpi/notification_bg_low_pressed.9.png",
+      "size": 229,
+      "compressed_size": 229
+    },
+    {
+      "name": "res/drawable-xxxhdpi/abc_ic_menu_share_mtrl_alpha.png",
+      "size": 1558,
+      "compressed_size": 1558
+    },
+    {
+      "name": "assets/apps/__UNI__8F6C3B7/www/hybrid/html/img/networkError.png",
+      "size": 46781,
+      "compressed_size": 46781
+    },
+    {
+      "name": "res/drawable-xhdpi/offline_pin.png",
+      "size": 321,
+      "compressed_size": 321
+    },
+    {
+      "name": "res/drawable-xxhdpi/ic_stream_video_shadow.png",
+      "size": 138,
+      "compressed_size": 138
+    },
+    {
+      "name": "res/drawable-xhdpi/dcloud_gallery_text_indicator.png",
+      "size": 153,
+      "compressed_size": 153
+    },
+    {
+      "name": "res/drawable-hdpi/weex_video_ic_return_back.png",
+      "size": 306,
+      "compressed_size": 306
+    },
+    {
+      "name": "res/drawable-xhdpi/side_bar_custom_menu_item_selected.png",
+      "size": 339,
+      "compressed_size": 339
+    },
+    {
+      "name": "res/mipmap-xhdpi/dcloud_gallery_edit_back.png",
+      "size": 1133,
+      "compressed_size": 1133
+    },
+    {
+      "name": "res/mipmap-xxxhdpi/image_ic_undo_disable.png",
+      "size": 714,
+      "compressed_size": 714
+    },
+    {
+      "name": "res/drawable/dcloud_gallery_btn_selected.png",
+      "size": 365,
+      "compressed_size": 365
+    },
+    {
+      "name": "res/drawable-mdpi/abc_list_pressed_holo_light.9.png",
+      "size": 229,
+      "compressed_size": 229
+    },
+    {
+      "name": "res/drawable-xxhdpi/ic_offline.png",
+      "size": 80311,
+      "compressed_size": 80311
+    },
+    {
+      "name": "res/drawable-xxhdpi/ic_switch_off.png",
+      "size": 3390,
+      "compressed_size": 3390
+    },
+    {
+      "name": "assets/apps/__UNI__8F6C3B7/www/assets/uniicons.32e978a5.ttf",
+      "size": 35824,
+      "compressed_size": 21301
+    },
+    {
+      "name": "assets/apps/__UNI__8F6C3B7/www/assets/newVersion.f75c9b1e.png",
+      "size": 4721,
+      "compressed_size": 4721
+    },
+    {
+      "name": "res/drawable-hdpi/abc_tab_indicator_mtrl_alpha.9.png",
+      "size": 217,
+      "compressed_size": 217
+    },
+    {
+      "name": "res/drawable-mdpi/abc_text_select_handle_middle_mtrl_dark.png",
+      "size": 462,
+      "compressed_size": 462
+    },
+    {
+      "name": "res/drawable-xxhdpi/ic_flash_on.webp",
+      "size": 340,
+      "compressed_size": 340
+    },
+    {
+      "name": "res/drawable-xxhdpi/scan_window_corner_left_bottom.png",
+      "size": 125,
+      "compressed_size": 125
+    },
+    {
+      "name": "res/drawable-xxhdpi/custom_scan_ray.png",
+      "size": 2759,
+      "compressed_size": 2759
+    },
+    {
+      "name": "res/drawable-xhdpi/side_bar_closebar.png",
+      "size": 261,
+      "compressed_size": 261
+    },
+    {
+      "name": "assets/apps/__UNI__8F6C3B7/www/assets/ai-testing-chapter.a378eea8.png",
+      "size": 160242,
+      "compressed_size": 160242
+    },
+    {
+      "name": "res/drawable-hdpi/dcloud_snow_white.png",
+      "size": 5426,
+      "compressed_size": 5426
+    },
+    {
+      "name": "res/mipmap-xxxhdpi/image_ic_undo.png",
+      "size": 761,
+      "compressed_size": 761
+    },
+    {
+      "name": "res/drawable-xxhdpi/abc_textfield_search_activated_mtrl_alpha.9.png",
+      "size": 209,
+      "compressed_size": 209
+    },
+    {
+      "name": "assets/apps/__UNI__8F6C3B7/www/assets/camera.ee3d709c.png",
+      "size": 10342,
+      "compressed_size": 10342
+    },
+    {
+      "name": "res/drawable-mdpi/abc_ic_star_black_48dp.png",
+      "size": 892,
+      "compressed_size": 892
+    },
+    {
+      "name": "res/drawable-xhdpi/dcloud_streamapp_icon.png",
+      "size": 2929,
+      "compressed_size": 2929
+    },
+    {
+      "name": "res/drawable-xhdpi/abc_ic_star_half_black_48dp.png",
+      "size": 982,
+      "compressed_size": 982
+    },
+    {
+      "name": "res/drawable-hdpi/abc_text_select_handle_middle_mtrl_light.png",
+      "size": 653,
+      "compressed_size": 653
+    },
+    {
+      "name": "res/drawable-hdpi/video_ic_battery_red.png",
+      "size": 126,
+      "compressed_size": 126
+    },
+    {
+      "name": "res/drawable-xhdpi/dcloud_streamapp_about_right_arrow.png",
+      "size": 451,
+      "compressed_size": 451
+    },
+    {
+      "name": "res/drawable-xhdpi/side_bar_home.png",
+      "size": 362,
+      "compressed_size": 362
+    },
+    {
+      "name": "res/drawable-xhdpi/abc_list_focused_holo.9.png",
+      "size": 251,
+      "compressed_size": 251
+    },
+    {
+      "name": "res/drawable-mdpi/abc_scrubber_control_to_pressed_mtrl_005.png",
+      "size": 278,
+      "compressed_size": 278
+    },
+    {
+      "name": "res/drawable-xhdpi/splash.png",
+      "size": 6835,
+      "compressed_size": 6835
+    },
+    {
+      "name": "res/drawable-hdpi/abc_ic_star_black_16dp.png",
+      "size": 493,
+      "compressed_size": 493
+    },
+    {
+      "name": "assets/apps/__UNI__8F6C3B7/www/assets/use-time-icon.9b558f64.png",
+      "size": 6193,
+      "compressed_size": 6193
+    },
+    {
+      "name": "res/drawable-xhdpi/dcloud_streamapp_icon_appdefault.png",
+      "size": 1735,
+      "compressed_size": 1735
+    },
+    {
+      "name": "res/drawable-hdpi/abc_ic_menu_selectall_mtrl_alpha.png",
+      "size": 269,
+      "compressed_size": 269
+    },
+    {
+      "name": "res/drawable-xhdpi/abc_list_selector_disabled_holo_dark.9.png",
+      "size": 259,
+      "compressed_size": 259
+    },
+    {
+      "name": "res/drawable-xxxhdpi/dcloud_gallery_permission_add.png",
+      "size": 2331,
+      "compressed_size": 2331
+    },
+    {
+      "name": "assets/apps/__UNI__8F6C3B7/www/assets/knowledge-course.46b6f1fa.png",
+      "size": 631991,
+      "compressed_size": 631991
+    },
+    {
+      "name": "res/drawable-xxhdpi/abc_scrubber_control_off_mtrl_alpha.png",
+      "size": 396,
+      "compressed_size": 396
+    },
+    {
+      "name": "res/drawable-xhdpi/abc_list_longpressed_holo.9.png",
+      "size": 229,
+      "compressed_size": 229
+    },
+    {
+      "name": "res/drawable-xxhdpi/abc_ab_share_pack_mtrl_alpha.9.png",
+      "size": 299,
+      "compressed_size": 299
+    },
+    {
+      "name": "res/drawable-xxhdpi/abc_ic_menu_cut_mtrl_alpha.png",
+      "size": 934,
+      "compressed_size": 934
+    },
+    {
+      "name": "res/drawable-xxhdpi/ic_video_play.webp",
+      "size": 294,
+      "compressed_size": 294
+    },
+    {
+      "name": "assets/apps/__UNI__8F6C3B7/www/assets/calendar-show-triangle-icon.3ee1592e.png",
+      "size": 243,
+      "compressed_size": 243
+    },
+    {
+      "name": "res/drawable-xxxhdpi/abc_btn_radio_to_on_mtrl_000.png",
+      "size": 1013,
+      "compressed_size": 1013
+    },
+    {
+      "name": "res/drawable-xxxhdpi/abc_spinner_mtrl_am_alpha.9.png",
+      "size": 526,
+      "compressed_size": 526
+    },
+    {
+      "name": "res/drawable-xhdpi/abc_textfield_activated_mtrl_alpha.9.png",
+      "size": 211,
+      "compressed_size": 211
+    },
+    {
+      "name": "res/drawable-hdpi/abc_text_select_handle_left_mtrl_light.png",
+      "size": 277,
+      "compressed_size": 277
+    },
+    {
+      "name": "res/drawable-xhdpi/notification_bg_normal_pressed.9.png",
+      "size": 246,
+      "compressed_size": 246
+    },
+    {
+      "name": "res/drawable-xxhdpi/home_icon_online.png",
+      "size": 7206,
+      "compressed_size": 7206
+    },
+    {
+      "name": "assets/apps/__UNI__8F6C3B7/www/assets/p2-2.ea4cdce9.png",
+      "size": 141487,
+      "compressed_size": 141487
+    },
+    {
+      "name": "res/drawable-hdpi/notification_bg_low_normal.9.png",
+      "size": 212,
+      "compressed_size": 212
+    },
+    {
+      "name": "res/drawable-hdpi/scan_from_album_click.webp",
+      "size": 498,
+      "compressed_size": 498
+    },
+    {
+      "name": "res/drawable-xhdpi/abc_text_select_handle_left_mtrl_dark.png",
+      "size": 347,
+      "compressed_size": 347
+    },
+    {
+      "name": "res/drawable-xhdpi/dcloud_actionsheet_single_normal.9.png",
+      "size": 394,
+      "compressed_size": 394
+    },
+    {
+      "name": "res/drawable-mdpi/abc_textfield_search_activated_mtrl_alpha.9.png",
+      "size": 206,
+      "compressed_size": 206
+    },
+    {
+      "name": "assets/apps/__UNI__8F6C3B7/www/assets/scan.91560eb5.png",
+      "size": 16182,
+      "compressed_size": 16182
+    },
+    {
+      "name": "res/drawable-mdpi/abc_scrubber_primary_mtrl_alpha.9.png",
+      "size": 231,
+      "compressed_size": 231
+    },
+    {
+      "name": "res/drawable-xxhdpi/abc_textfield_search_default_mtrl_alpha.9.png",
+      "size": 217,
+      "compressed_size": 217
+    },
+    {
+      "name": "res/drawable-hdpi/video_ic_fullscreen.png",
+      "size": 439,
+      "compressed_size": 439
+    },
+    {
+      "name": "res/drawable-xxxhdpi/abc_ic_star_half_black_48dp.png",
+      "size": 1648,
+      "compressed_size": 1648
+    },
+    {
+      "name": "res/drawable-xxhdpi/ic_select.png",
+      "size": 561,
+      "compressed_size": 561
+    },
+    {
+      "name": "assets/res/HBuilder.png",
+      "size": 7457,
+      "compressed_size": 7457
+    },
+    {
+      "name": "res/drawable-xxhdpi/home_icon_dl.png",
+      "size": 7373,
+      "compressed_size": 7373
+    },
+    {
+      "name": "res/drawable-hdpi/abc_scrubber_control_to_pressed_mtrl_005.png",
+      "size": 386,
+      "compressed_size": 386
+    },
+    {
+      "name": "res/drawable-xhdpi/side_bar_share.png",
+      "size": 704,
+      "compressed_size": 704
+    },
+    {
+      "name": "res/drawable-hdpi/abc_textfield_search_default_mtrl_alpha.9.png",
+      "size": 207,
+      "compressed_size": 207
+    },
+    {
+      "name": "res/drawable-xhdpi/abc_tab_indicator_mtrl_alpha.9.png",
+      "size": 218,
+      "compressed_size": 218
+    },
+    {
+      "name": "res/drawable-xhdpi/dcloud_streamapp_about_share.png",
+      "size": 659,
+      "compressed_size": 659
+    },
+    {
+      "name": "res/drawable-mdpi/abc_btn_switch_to_on_mtrl_00012.9.png",
+      "size": 959,
+      "compressed_size": 959
+    },
+    {
+      "name": "res/drawable-xxxhdpi/abc_btn_switch_to_on_mtrl_00012.9.png",
+      "size": 3193,
+      "compressed_size": 3193
+    },
+    {
+      "name": "res/drawable-xxhdpi/icon_home.png",
+      "size": 820,
+      "compressed_size": 820
+    },
+    {
+      "name": "res/drawable-xhdpi/dcloud_streamapp_about_update.png",
+      "size": 775,
+      "compressed_size": 775
+    },
+    {
+      "name": "res/drawable-hdpi/weex_video_ic_video_play.png",
+      "size": 399,
+      "compressed_size": 399
+    },
+    {
+      "name": "res/mipmap-xxxhdpi/image_ic_adjust.png",
+      "size": 1020,
+      "compressed_size": 1020
+    },
+    {
+      "name": "res/drawable-mdpi/abc_list_selector_disabled_holo_light.9.png",
+      "size": 240,
+      "compressed_size": 240
+    },
+    {
+      "name": "res/drawable-xhdpi/abc_ic_menu_copy_mtrl_am_alpha.png",
+      "size": 236,
+      "compressed_size": 236
+    },
+    {
+      "name": "res/drawable/dcloud_ad_actionsheet_top_pressed.9.png",
+      "size": 340,
+      "compressed_size": 340
+    },
+    {
+      "name": "res/drawable-mdpi/abc_text_select_handle_middle_mtrl_light.png",
+      "size": 462,
+      "compressed_size": 462
+    }
+  ],
+  "signature_note": "Repacking invalidates the original APK signature. Some original signature entries were unreadable in the nonstandard source container."
+}
