@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no">
+  <title>Document</title>
+  <style>
+    :root {
+      --primary-color: #23c24e;
+    }
+
+    html,
+    body {
+      margin: 0;
+      padding: 0;
+    }
+
+    button {
+      -webkit-tap-highlight-color: transparent;
+      outline: none;
+      border: none;
+      background-color: var(--primary-color);
+    }
+
+    dykt-print-content {
+      height: 100vh;
+    }
+
+    dialog {
+      padding: 0;
+      border: none;
+      background: none;
+      outline: none;
+    }
+
+    .operation-dialog {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px 0;
+      inset: auto 0 0 0;
+      margin: auto;
+      padding: 30px;
+    }
+
+    .operation-dialog::backdrop {
+      background: none;
+    }
+
+    .operation-dialog .error {
+      color: red;
+      padding: 0 1em;
+      line-height: 2em;
+      background: #fff;
+      border-radius: 1em;
+      box-shadow: 0 0 10px rgb(0 0 0 / 0.2);
+    }
+
+    .operation-dialog .error:empty {
+      display: none;
+    }
+
+    .operation-dialog .operations {
+      display: flex;
+      justify-content: center;
+      gap: 0 20px;
+    }
+
+    .operation-dialog button {
+      height: 50px;
+      padding: 0 30px;
+      border-radius: 25px;
+      border: none;
+      background: var(--primary-color);
+      color: #fff;
+      font-size: 22px;
+    }
+
+    .operation-dialog button:disabled {
+      opacity: 0.5;
+      cursor: no-drop;
+    }
+
+    @media print {
+      .operation-dialog {
+        display: none;
+      }
+    }
+
+    .mail-dialog[open] {
+      display: flex;
+      flex-direction: column;
+      border-radius: 10px;
+      background: linear-gradient(180deg, #E5F8EB 0%, #FFF 29.69%);
+    }
+
+
+    .mail-dialog::backdrop {
+      background: rgba(0, 0, 0, 0.5);
+    }
+
+    .mail-dialog form {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 30px;
+    }
+
+    .mail-dialog .close {
+      align-self: flex-end;
+      position: fixed;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 22px;
+      height: 22px;
+      margin: -34px -40px auto auto;
+      border: 2px solid #fff;
+      border-radius: 50%;
+    }
+
+    .mail-dialog .close::before,
+    .mail-dialog .close::after {
+      content: '';
+      position: absolute;
+      width: 50%;
+      height: 2px;
+      background: #fff;
+      border-radius: 2px;
+    }
+
+    .mail-dialog .close::before {
+      transform: rotate(45deg);
+    }
+
+    .mail-dialog .close::after {
+      transform: rotate(-45deg);
+    }
+
+    .mail-dialog .title {
+      font-size: 16px;
+      font-weight: bold;
+      color: var(--primary-color);
+    }
+
+    .mail-dialog .mail {
+      margin-top: 30px;
+      width: 313px;
+      height: 40px;
+      padding: 0 15px;
+      border-radius: 5px;
+      border: 1px solid #D9D9D9;
+      font-size: 14px;
+      font-family: inherit;
+    }
+
+    .mail-dialog .mail:focus {
+      border-color: var(--primary-color);
+      outline: none;
+    }
+
+    .mail-dialog .mailError {
+      align-self: flex-start;
+      height: 16px;
+      font-size: 12px;
+      color: #f00;
+    }
+
+    .mail-dialog .submit {
+      width: 140px;
+      height: 30px;
+      margin-top: 15px;
+      border-radius: 15px;
+      font-size: 14px;
+      color: #fff;
+    }
+
+    .mail-dialog .submit:disabled {
+      background: rgb(34 34 34 / 0.5);
+    }
+  </style>
+</head>
+
+<body>
+  <dialog class="operation-dialog">
+    <div class="error"></div>
+    <div class="operations">
+      <button class="print" disabled>打印</button>
+      <button class="toMail">发送到邮箱</button>
+    </div>
+  </dialog>
+  <dialog class="mail-dialog">
+    <div class="close"></div>
+    <form>
+      <div class="title">发送到邮箱</div>
+      <input class="mail" type="email" placeholder="请输入邮箱地址" />
+      <div class="mailError"></div>
+      <button class="submit" type="submit" disabled>发送</button>
+    </form>
+  </dialog>
+  <script type="module">
+    import './index.js'
+    const searchParams = new URLSearchParams(location.search)
+    const props = {
+      testEnv: searchParams.get('testEnv') === 'true' || undefined,
+      title: searchParams.get('title'),
+      practiceIds: JSON.parse(searchParams.get('practiceIds') || 'null') || undefined,
+      groupedPractices: JSON.parse(searchParams.get('groupedPractices') || 'null') || undefined,
+      typeVisible: searchParams.get('typeVisible') === 'true' || undefined,
+      answerVisible: +searchParams.get('answerVisible'),
+      analysisVisible: +searchParams.get('analysisVisible'),
+    }
+
+    const elContent = document.createElement('dykt-print-content')
+    const elPrint = document.querySelector('.print')
+    const elError = document.querySelector('.error')
+    const elToMail = document.querySelector('.toMail')
+
+    for (const prop in props) {
+      if (props[prop] !== undefined) {
+        elContent[prop] = props[prop]
+      }
+    }
+
+    document.body.appendChild(elContent)
+    document.querySelector('.operation-dialog').showModal()
+
+    window.addEventListener('message', (e) => {
+      if (e.data && e.data.type === 'allImgFinished') {
+        const errorImgCount = e.data.data.errorImgCount
+        if (errorImgCount) {
+          elError.innerHTML = `有${errorImgCount}张图片加载失败，请谨慎打印`
+        }
+        elPrint.disabled = false
+      }
+    })
+
+    elPrint.onclick = () => {
+      location.href = 'print://do'
+    }
+
+    elToMail.onclick = () => {
+      document.querySelector('.mail-dialog').showModal()
+    }
+  </script>
+  <script type="module">
+    const searchParams = new URLSearchParams(location.search)
+    const elMailDialog = document.querySelector('.mail-dialog')
+    const elForm = elMailDialog.querySelector('form')
+    const elClose = elMailDialog.querySelector('.close')
+    const elMail = elMailDialog.querySelector('.mail')
+    const elError = elMailDialog.querySelector('.mailError')
+    const elSubmit = elMailDialog.querySelector('.submit')
+
+    let nextSendRestSecound = 0
+    let nextSendTimer = 0
+
+    function onMailChange () {
+      const emailPattern = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/
+      if (elMail.value.trim() === '') {
+        elError.textContent = ''
+        elSubmit.disabled = true
+      } else if (!emailPattern.test(elMail.value)) {
+        elError.textContent = '请输入有效的邮箱地址'
+        elSubmit.disabled = true
+      } else {
+        elError.textContent = ''
+        elSubmit.disabled = false
+      }
+    }
+
+    const defaultEmail = searchParams.get('email')
+    if (defaultEmail) {
+      elMail.value = defaultEmail
+      onMailChange()
+    }
+
+    elClose.onclick = () => {
+      elMailDialog.close()
+    }
+
+    elMail.oninput = () => {
+      onMailChange()
+    }
+
+    elForm.onsubmit = (e) => {
+      e.preventDefault()
+      location.href = 'print://mail?email=' + elMail.value
+    }
+
+    window.sendEmailSuccess = () => {
+      elMail.disabled = true
+      elSubmit.disabled = true
+      nextSendRestSecound = 60
+      nextSendTimer = setInterval(() => {
+        if (nextSendRestSecound <= 0) {
+          clearInterval(nextSendTimer)
+          elMail.disabled = false
+          elSubmit.disabled = false
+          elSubmit.textContent = '发送'
+        } else {
+          elSubmit.textContent = `发送(${nextSendRestSecound}s后重试)`
+          nextSendRestSecound--
+        }
+      }, 1000)
+    }
+  </script>
+</body>
+
+</html>
