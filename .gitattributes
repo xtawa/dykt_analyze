@@ -1,0 +1,4 @@
+*.apk filter=lfs diff=lfs merge=lfs -text
+*.penc filter=lfs diff=lfs merge=lfs -text
+*.idsig filter=lfs diff=lfs merge=lfs -text
+*.keystore filter=lfs diff=lfs merge=lfs -text
