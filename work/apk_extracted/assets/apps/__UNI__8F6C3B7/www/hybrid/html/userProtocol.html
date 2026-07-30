@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title></title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: transparent;
+    }
+
+    .container {
+      width: 100vw;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(0, 0, 0, 0.5);
+    }
+
+    .popup {
+      width: 90vw;
+      height: 85vh;
+      display: flex;
+      flex-direction: column;
+      background: #fff;
+      border-radius: 20px;
+      position: relative;
+    }
+
+    .close {
+      position: absolute;
+      right: 0;
+      top: 0;
+      width: 50px;
+      height: 50px;
+    }
+
+    .close::before,
+    .close::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 0;
+      bottom: 0;
+      width: 30px;
+      height: 2px;
+      margin: auto;
+      background: #666;
+    }
+    .close::before{
+      transform: rotate(45deg);
+    }
+    .close::after{
+      transform: rotate(-45deg);
+    }
+    .content{
+      flex: 1;
+      padding: 30px 40px;
+      overflow-y: auto;
+      font-size: 20px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <div class="popup">
+      <div class="close"></div>
+      <div class="content"></div>
+    </div>
+  </div>
+  <script>
+    fetch('https://dykt-file.oss-cn-beijing.aliyuncs.com/protocol/practice-book-user.txt').then((res) => {
+			res.text().then((data) => {
+        document.querySelector('.content').innerHTML = data
+			})
+		})
+    document.querySelector('.close').addEventListener('click', () => {
+      plus.webview.currentWebview().close()
+    })
+  </script>
+</body>
+
+</html>
